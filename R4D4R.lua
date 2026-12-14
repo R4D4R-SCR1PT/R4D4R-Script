@@ -2,7 +2,7 @@
 -- K = open/close the menu (change it in Settings tab)
 -- Lock-on: hold Right Mouse Button
 -- Drag any tab to reorder it. Customize tab = scene themes. Players tab = combined list with priority + hotkeys.
-
+print("loaded from github")
 local Players = game:GetService("Players")
 local UIS = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")                                                                    
